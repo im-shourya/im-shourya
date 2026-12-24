@@ -175,6 +175,16 @@ I build AI products end to end with Next.js, TypeScript, FastAPI and NestJS.<br>
   />
 </p>
 
+<br>
+
+<p align="center">
+  <img
+    src="https://streak-stats.demolab.com?user=im-shourya&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7C83FF&fire=58A6FF&currStreakLabel=7C83FF&cache_seconds=0&t=1234567890"
+    width="70%"
+    alt="GitHub Contribution Streak"
+  />
+</p>
+
 ---
 
 <p align="center">
