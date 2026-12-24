@@ -64,38 +64,96 @@
 
 ---
 
+<!-- ========================================================= -->
+<!--                           ABOUT                           -->
+<!-- ========================================================= -->
+
 <h2 align="center">About</h2>
 
 <p align="center">
-Full-stack developer and B.Tech CSE student at SRMIST (2025–2029).<br>
-I build AI products end to end with Next.js, TypeScript, FastAPI and NestJS.<br>
-<b>Looking for software engineering internships for 2027.</b><br>
-<a href="mailto:shourya@shouryaparashar.in">shourya@shouryaparashar.in</a>
+  Full-stack developer and B.Tech CSE student at SRMIST (2025–2029).<br>
+  I build AI products end to end with Next.js, TypeScript, FastAPI and NestJS.
 </p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/OPEN_TO_2027_INTERNSHIPS-7C83FF?style=for-the-badge&labelColor=0D1117" alt="OPEN TO 2027 INTERNSHIPS" />
+  <a href="mailto:shourya@shouryaparashar.in"><img src="https://img.shields.io/badge/EMAIL_ME-58A6FF?style=for-the-badge&labelColor=0D1117" alt="EMAIL ME" /></a>
+</p>
+
+---
+
+<!-- ========================================================= -->
+<!--                       SELECTED WORK                       -->
+<!-- ========================================================= -->
 
 <h2 align="center">Selected Work</h2>
 
-| Project | What it does | Links |
-|---|---|---|
-| **Archie** | System-design board you talk to, with traffic and failure simulation | [Live](https://archie-rb2x.onrender.com) · [Code](https://github.com/im-shourya/Archie) |
-| **RECRUIT.AI** | AI-assisted hiring: one apply link, task submissions, voice interviews | [Live](https://recruitai.shouryaparashar.in) · [Code](https://github.com/im-shourya/RECURIT.AI) |
-| **Voice-RAG** | Speech to text, hybrid retrieval, grounded answer | [Code](https://github.com/im-shourya/Voice-RAG) |
-| **RESQ** | Animal emergency rescue coordination. Won the UN Academic Impact problem statement at Foundathon 3.0 | [Live](https://resq1-wheat.vercel.app) · [Code](https://github.com/im-shourya/resq1) |
-| **StratosAI** | AI readiness assessment with a dashboard and roadmap | [Code](https://github.com/im-shourya/StratosAI) |
+<table align="center">
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>Archie</h3>
+<p>System-design board you talk to, with traffic and failure simulation</p>
+<p><a href="https://archie-rb2x.onrender.com"><img src="https://img.shields.io/badge/LIVE-7C83FF?style=flat-square&labelColor=0D1117" alt="LIVE" /></a>&nbsp;<a href="https://github.com/im-shourya/Archie"><img src="https://img.shields.io/badge/CODE-21262D?style=flat-square&labelColor=0D1117&logo=github" alt="CODE" /></a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<h3>RECRUIT.AI</h3>
+<p>AI-assisted hiring: one apply link, task submissions, voice interviews</p>
+<p><a href="https://recruitai.shouryaparashar.in"><img src="https://img.shields.io/badge/LIVE-7C83FF?style=flat-square&labelColor=0D1117" alt="LIVE" /></a>&nbsp;<a href="https://github.com/im-shourya/RECURIT.AI"><img src="https://img.shields.io/badge/CODE-21262D?style=flat-square&labelColor=0D1117&logo=github" alt="CODE" /></a></p>
+</td>
+</tr>
+<tr>
+<td width="50%" align="center" valign="top">
+<h3>Voice-RAG</h3>
+<p>Speech to text, hybrid retrieval, grounded answer</p>
+<p><a href="https://github.com/im-shourya/Voice-RAG"><img src="https://img.shields.io/badge/CODE-21262D?style=flat-square&labelColor=0D1117&logo=github" alt="CODE" /></a></p>
+</td>
+<td width="50%" align="center" valign="top">
+<h3>RESQ</h3>
+<p>Animal emergency rescue coordination, built at Foundathon 3.0</p>
+<p><a href="https://resq1-wheat.vercel.app"><img src="https://img.shields.io/badge/LIVE-7C83FF?style=flat-square&labelColor=0D1117" alt="LIVE" /></a>&nbsp;<a href="https://github.com/im-shourya/resq1"><img src="https://img.shields.io/badge/CODE-21262D?style=flat-square&labelColor=0D1117&logo=github" alt="CODE" /></a></p>
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center" valign="top">
+<h3>StratosAI</h3>
+<p>AI readiness assessment with a dashboard and roadmap</p>
+<p><a href="https://github.com/im-shourya/StratosAI"><img src="https://img.shields.io/badge/CODE-21262D?style=flat-square&labelColor=0D1117&logo=github" alt="CODE" /></a></p>
+</td>
+</tr>
+</table>
+
+---
+
+<!-- ========================================================= -->
+<!--                            NOW                            -->
+<!-- ========================================================= -->
 
 <h2 align="center">Now</h2>
 
-- Developer at The Dream Team In, Chennai
-- Associate Technical Lead, GDG on Campus SRM
-- Lead, HackerRank Campus Crew SRMIST
-- Head of Operations, Quantum Computing Club SRM
-- B.Tech CSE at SRMIST, 2025–2029
+<p align="center">
+  <img src="https://img.shields.io/badge/Developer_%40_The_Dream_Team_In-7C83FF?style=flat-square&labelColor=0D1117" alt="Developer @ The Dream Team In" />
+  <img src="https://img.shields.io/badge/Associate_Technical_Lead_%40_GDG_On_Campus_SRM-58A6FF?style=flat-square&labelColor=0D1117" alt="Associate Technical Lead @ GDG On Campus SRM" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Lead_%40_HackerRank_Campus_Crew-7C83FF?style=flat-square&labelColor=0D1117" alt="Lead @ HackerRank Campus Crew" />
+  <img src="https://img.shields.io/badge/Head_of_Operations_%40_Quantum_Computing_Club-58A6FF?style=flat-square&labelColor=0D1117" alt="Head of Operations @ Quantum Computing Club" />
+</p>
+
+---
+
+<!-- ========================================================= -->
+<!--                        RECOGNITION                        -->
+<!-- ========================================================= -->
 
 <h2 align="center">Recognition</h2>
 
-- Won the UN Academic Impact problem statement at Foundathon 3.0 with [RESQ](https://github.com/im-shourya/resq1)
-- Letter of Recognition, HackerRank Campus Crew Program
-- Selected for the McKinsey Forward Program
+<p align="center">
+  <img src="https://img.shields.io/badge/Winner%3A_UN_Academic_Impact_problem_statement%2C_Foundathon_3.0-7C83FF?style=flat-square&labelColor=0D1117" alt="Winner: UN Academic Impact problem statement, Foundathon 3.0" />
+</p>
+<p align="center">
+  <img src="https://img.shields.io/badge/Letter_of_Recognition%3A_HackerRank_Campus_Crew-7C83FF?style=flat-square&labelColor=0D1117" alt="Letter of Recognition: HackerRank Campus Crew" />
+  <img src="https://img.shields.io/badge/McKinsey_Forward_Program-58A6FF?style=flat-square&labelColor=0D1117" alt="McKinsey Forward Program" />
+</p>
 
 ---
 
