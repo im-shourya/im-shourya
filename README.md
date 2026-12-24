@@ -64,6 +64,41 @@
 
 ---
 
+<h2 align="center">About</h2>
+
+<p align="center">
+Full-stack developer and B.Tech CSE student at SRMIST (2025–2029).<br>
+I build AI products end to end with Next.js, TypeScript, FastAPI and NestJS.<br>
+<b>Looking for software engineering internships for 2027.</b><br>
+<a href="mailto:shourya@shouryaparashar.in">shourya@shouryaparashar.in</a>
+</p>
+
+<h2 align="center">Selected Work</h2>
+
+| Project | What it does | Links |
+|---|---|---|
+| **Archie** | System-design board you talk to, with traffic and failure simulation | [Live](https://archie-rb2x.onrender.com) · [Code](https://github.com/im-shourya/Archie) |
+| **RECRUIT.AI** | AI-assisted hiring: one apply link, task submissions, voice interviews | [Live](https://recruitai.shouryaparashar.in) · [Code](https://github.com/im-shourya/RECURIT.AI) |
+| **Voice-RAG** | Speech to text, hybrid retrieval, grounded answer | [Code](https://github.com/im-shourya/Voice-RAG) |
+| **RESQ** | Animal emergency rescue coordination. Won the UN Academic Impact problem statement at Foundathon 3.0 | [Live](https://resq1-wheat.vercel.app) · [Code](https://github.com/im-shourya/resq1) |
+| **StratosAI** | AI readiness assessment with a dashboard and roadmap | [Code](https://github.com/im-shourya/StratosAI) |
+
+<h2 align="center">Now</h2>
+
+- Developer at The Dream Team In, Chennai
+- Associate Technical Lead, GDG on Campus SRM
+- Lead, HackerRank Campus Crew SRMIST
+- Head of Operations, Quantum Computing Club SRM
+- B.Tech CSE at SRMIST, 2025–2029
+
+<h2 align="center">Recognition</h2>
+
+- Won the UN Academic Impact problem statement at Foundathon 3.0 with [RESQ](https://github.com/im-shourya/resq1)
+- Letter of Recognition, HackerRank Campus Crew Program
+- Selected for the McKinsey Forward Program
+
+---
+
 <!-- ========================================================= -->
 <!--                        TECHNOLOGY                          -->
 <!-- ========================================================= -->
@@ -140,46 +175,7 @@
   />
 </p>
 
-<br>
-
-<p align="center">
-  <img
-    src="https://streak-stats.demolab.com?user=im-shourya&theme=github-dark-blue&hide_border=true&background=0D1117&ring=7C83FF&fire=58A6FF&currStreakLabel=7C83FF&cache_seconds=0&t=1234567890"
-    width="70%"
-    alt="GitHub Contribution Streak"
-  />
-</p>
-
-<br>
-
-
-![im-shourya's github activity graph](https://github-readme-activity-graph-nine-delta.vercel.app/graph?username=im-shourya&bg_color=0D1117&color=C9D1D9&line=7C83FF&point=ffffff&area=true&hide_border=true)
-
-
-<!-- <p align="center">
-  <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=im-shourya&bg_color=0D1117&color=C9D1D9&line=7C83FF&point=58A6FF&area_color=7C83FF&area=true&hide_border=true"
-    width="100%"
-    alt="GitHub Contribution Activity"
-  />
-</p> -->
-
-
-
 ---
-
-<!-- ========================================================= -->
-<!--                         TROPHIES                           -->
-<!-- ========================================================= -->
-
-<h2 align="center">GitHub Trophies</h2>
-
-<p align="center"> 
-  <a href="https://github.com/ryo-ma/github-profile-trophy"><img src="https://trophygithubreadmelang.cybee.dpdns.org/?username=im-shourya&theme=aura" alt="im-shourya" />
-  </a> 
-</p>
-
-<br>
 
 <p align="center">
   <img
